@@ -1,0 +1,49 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 604 >>
+stream
+BT
+/F1 11 Tf
+1 0 0 1 50 780 Tm (Nu Pagamentos S.A. - Fatura do Cartao Nubank) Tj
+1 0 0 1 50 760 Tm (Vencimento: 10/12/2025) Tj
+1 0 0 1 50 740 Tm (Total da fatura: R$ 284,80) Tj
+1 0 0 1 50 700 Tm (05 NOV) Tj
+1 0 0 1 120 700 Tm (DROGASIL 123) Tj
+1 0 0 1 450 700 Tm (R$ 89,90) Tj
+1 0 0 1 50 680 Tm (12 NOV) Tj
+1 0 0 1 120 680 Tm (MERCADO LIVRE - Parcela 2/5) Tj
+1 0 0 1 450 680 Tm (R$ 199,90) Tj
+1 0 0 1 50 660 Tm (18 NOV) Tj
+1 0 0 1 120 660 Tm (Estorno IFOOD) Tj
+1 0 0 1 450 660 Tm (-R$ 5,00) Tj
+1 0 0 1 50 640 Tm (20 NOV) Tj
+1 0 0 1 120 640 Tm (Pagamento recebido) Tj
+1 0 0 1 450 640 Tm (-R$ 250,00) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000896 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+993
+%%EOF
